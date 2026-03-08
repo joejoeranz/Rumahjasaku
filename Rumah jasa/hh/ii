@@ -1,0 +1,51 @@
+contact .row {
+  display: flex;
+  margin-top: 2rem;
+  background-color: #222;
+  flex-wrap: wrap;
+}
+
+.contact .row .map {
+  flex: 1 1 4rem;
+  width: 100%;
+  object-fit: cover;
+}
+
+.contact .row form {
+  display: inline-block;
+ 
+}
+.contact .row form .input-group {
+  display: flex;
+  align-items: center;
+  margin-top: 2rem;
+  background-color: var(--bg);
+  border: 1px solid #eee;
+  padding-left: 2rem;
+}
+
+.contact .row form .input-group input {
+  width: 100%;
+  padding: 2rem;
+  font-size: 1.7rem;
+  background: none;
+  color: #fff;
+}
+
+.contact .row form .btn,
+.menu .row .btn {
+  margin-top: 3rem;
+  display: inline-block;
+  padding: 1rem 3rem;
+  font-size: 2rem;
+  background-color: var(--primary);
+  cursor: pointer;
+}
+
+
+<section class="hero" id="contact">
+        <main class="content">
+            <h1>Nikmati Kemudahan Dalam<span> Menyelesaikan Pekerjaan</span></h1>
+            <a href="#contact" class="cta" >Hubungi Kami Sekarang</a>
+        </main>
+    </section>
